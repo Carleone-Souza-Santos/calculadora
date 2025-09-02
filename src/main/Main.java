@@ -32,7 +32,7 @@ public class Main {
             }
 
             if (!operacoes.containsKey(escolha)) {
-                System.out.println("❌ Operação inválida! Tente novamente.\n");
+                System.out.println("Operação inválida! Tente novamente.\n");
                 continue;
             }
 
@@ -48,7 +48,7 @@ public class Main {
                 double resultado = op.calcular(valor1, valor2);
                 System.out.println("Resultado da " + op.getNome() + ": " + resultado);
             } catch (IllegalArgumentException e) {
-                System.out.println("❌ " + e.getMessage());
+                System.out.println(" ! " + e.getMessage());
             }
 
             System.out.println("------------------------------\n");
